@@ -2,6 +2,10 @@
 
 A Swift and AppKit menu bar app for macOS 13 Ventura or later. The prebuilt app supports Apple silicon and Intel. It runs locally, with no network calls or third-party runtime libraries.
 
+**[Download Twinkle 1.2 for Mac](https://github.com/Hasindu23/Christmas-/raw/refs/tags/v1.2/Downloads/Twinkle-1.2.zip)** · 2.7 MB · Apple silicon and Intel
+
+[Release notes and checksum](https://github.com/Hasindu23/Christmas-/releases/tag/v1.2)
+
 ## On your Mac
 
 If you already have Twinkle running, quit that copy first. If the sparkles are hidden, open Activity Monitor, search for Twinkle, select it and click the stop button, then Quit.
